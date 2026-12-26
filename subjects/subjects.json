@@ -1,0 +1,888 @@
+{
+ "link": "https://claude.ai/artifact/A5vaH9RJ6jJ8rYrrreuJkN",
+ "now": 3,
+ "semesters": [
+  {
+   "n": 1
+  },
+  {
+   "n": 2
+  },
+  {
+   "n": 3,
+   "shared": [
+    [
+     "Quantization and distillation",
+     "<a href=\"#mlso-c15\">ML System Optimization, chapter 15</a>",
+     "<a href=\"#edge-s11\">ML on the Edge, Session 11</a>; <a href=\"#llm-s7\">LLMs, Session 7</a>"
+    ],
+    [
+     "Pruning",
+     "<a href=\"#mlso-c14\">ML System Optimization, chapter 14</a>",
+     "ML on the Edge, <a href=\"#edge-s4\">Session 4</a> and <a href=\"#edge-s11\">Session 11</a>"
+    ],
+    [
+     "Federated learning",
+     "<a href=\"#edge-s13\">ML on the Edge, Session 13</a>",
+     "<a href=\"#mlso-c17\">ML System Optimization, chapter 17</a>"
+    ],
+    [
+     "Latency and throughput",
+     "<a href=\"#mlso-c1\">ML System Optimization, chapter 1</a>",
+     "<a href=\"#edge-s4\">ML on the Edge, Session 4</a>"
+    ],
+    [
+     "KV cache and LLM serving",
+     "<a href=\"#llm-s6\">LLMs, Session 6</a>",
+     "<a href=\"#mlso-c16\">ML System Optimization, chapter 16</a>"
+    ],
+    [
+     "Attention and BERT",
+     "<a href=\"#cai-s2\">Conversational AI, Session 2</a>",
+     "<a href=\"#llm-s3\">LLMs, Session 3</a>"
+    ],
+    [
+     "BPE and tokens",
+     "<a href=\"#llm-s1\">LLMs, Session 1</a>",
+     "<a href=\"#cai-s1\">Conversational AI, Session 1</a>"
+    ],
+    [
+     "LoRA, RLHF and DPO",
+     "LLMs, <a href=\"#llm-s3\">Session 3</a> and <a href=\"#llm-s9\">Session 9</a>",
+     "<a href=\"#cai-old\">Conversational AI, older topics</a>"
+    ],
+    [
+     "RAG",
+     "<a href=\"#llm-s12\">LLMs, Session 12</a>",
+     "Conversational AI, <a href=\"#cai-s6\">Session 6</a> and <a href=\"#cai-s7\">Sessions 7 and 8</a>"
+    ],
+    [
+     "Agents, memory, function calling",
+     "<a href=\"#llm-s13\">LLMs, Session 13</a>",
+     "Conversational AI, <a href=\"#cai-s4\">Session 4</a> and <a href=\"#cai-s5\">Session 5</a>"
+    ]
+   ]
+  },
+  {
+   "n": 4
+  }
+ ],
+ "subjects": [
+  {
+   "key": "mlso",
+   "sem": 3,
+   "short": "ML Systems",
+   "name": "ML System Optimization",
+   "code": "AIMLCZG516",
+   "about": "17 chapters, 7 solved past papers, quiz and calculators.",
+   "exam": [
+    "30%, closed book, Sessions 1–8",
+    "40%, open book, all sessions",
+    "Quizzes 10%, assignment or lab 20%"
+   ],
+   "js": true,
+   "chapters": [
+    {
+     "id": "mlso-c1",
+     "t": "Chapter 1: Metrics and complexity",
+     "n": 12
+    },
+    {
+     "id": "mlso-c2",
+     "t": "Chapter 2: Parallelization",
+     "n": 7
+    },
+    {
+     "id": "mlso-c3",
+     "t": "Chapter 3: CPU, GPU, TPU, clusters",
+     "n": 9
+    },
+    {
+     "id": "mlso-c4",
+     "t": "Chapter 4: MapReduce and top-k",
+     "n": 6
+    },
+    {
+     "id": "mlso-c5",
+     "t": "Chapter 5: k-NN and k-means",
+     "n": 4
+    },
+    {
+     "id": "mlso-c6",
+     "t": "Chapter 6: Trees, forests, XGBoost",
+     "n": 4
+    },
+    {
+     "id": "mlso-c7",
+     "t": "Chapter 7: SVM, SGD, CNN",
+     "n": 4
+    },
+    {
+     "id": "mlso-c8",
+     "t": "Chapter 8: Distributed training",
+     "n": 6
+    },
+    {
+     "id": "mlso-c9",
+     "t": "Chapter 9: Parameter server, SSP",
+     "n": 5
+    },
+    {
+     "id": "mlso-c10",
+     "t": "Chapter 10: Spark, TF, PyTorch",
+     "n": 6
+    },
+    {
+     "id": "mlso-c11",
+     "t": "Chapter 11: All-reduce, D-SGD",
+     "n": 6
+    },
+    {
+     "id": "mlso-c12",
+     "t": "Chapter 12: Async and large networks",
+     "n": 4
+    },
+    {
+     "id": "mlso-c13",
+     "t": "Chapter 13: Distributed convolution",
+     "n": 7
+    },
+    {
+     "id": "mlso-c14",
+     "t": "Chapter 14: Compression, pruning",
+     "n": 7
+    },
+    {
+     "id": "mlso-c15",
+     "t": "Chapter 15: Quantization, KD, edge",
+     "n": 5
+    },
+    {
+     "id": "mlso-c16",
+     "t": "Chapter 16: Generative AI",
+     "n": 5
+    },
+    {
+     "id": "mlso-c17",
+     "t": "Chapter 17: Federated learning",
+     "n": 6
+    },
+    {
+     "id": "mlso-forms",
+     "t": "Formula sheet: All formulas by topic",
+     "n": 7
+    },
+    {
+     "id": "mlso-papers",
+     "t": "Past papers: 7 papers, solved",
+     "n": 7
+    },
+    {
+     "id": "mlso-mock",
+     "t": "Mock tests: Mid-sem and end-sem",
+     "n": 2
+    },
+    {
+     "id": "mlso-gloss",
+     "t": "Glossary: Words and sources",
+     "n": 2
+    }
+   ],
+   "pdf": {
+    "file": "pdf/mlso.pdf",
+    "pages": 149,
+    "bytes": 6739213,
+    "parts": [
+     {
+      "t": "Start here and contents",
+      "a": 1,
+      "b": 8
+     },
+     {
+      "t": "Chapter 1: Performance metrics and complexity",
+      "a": 9,
+      "b": 18
+     },
+     {
+      "t": "Chapter 2: Parallelization paradigms",
+      "a": 19,
+      "b": 28
+     },
+     {
+      "t": "Chapter 3: Modern hardware: CPU, GPU, TPU and clusters",
+      "a": 29,
+      "b": 37
+     },
+     {
+      "t": "Chapter 4: MapReduce, distributed top-k and parallel cost\nanalysis",
+      "a": 38,
+      "b": 41
+     },
+     {
+      "t": "Chapter 5: Parallel k-NN and k-means",
+      "a": 42,
+      "b": 47
+     },
+     {
+      "t": "Chapter 6: Decision trees, random forests and XGBoost",
+      "a": 48,
+      "b": 52
+     },
+     {
+      "t": "Chapter 7: Parallel SVM, gradient descent and CNN",
+      "a": 53,
+      "b": 57
+     },
+     {
+      "t": "Chapter 8: Distributed training strategies",
+      "a": 58,
+      "b": 64
+     },
+     {
+      "t": "Chapter 9: Parameter server and synchronization strategies",
+      "a": 65,
+      "b": 71
+     },
+     {
+      "t": "Chapter 10: Spark, TensorFlow and PyTorch",
+      "a": 72,
+      "b": 75
+     },
+     {
+      "t": "Chapter 11: Decentralized SGD and all-reduce",
+      "a": 76,
+      "b": 83
+     },
+     {
+      "t": "Chapter 12: Asynchronous parallelism and large-scale networks",
+      "a": 84,
+      "b": 88
+     },
+     {
+      "t": "Chapter 13: Distributed convolution and GPU kernels for CNN",
+      "a": 89,
+      "b": 94
+     },
+     {
+      "t": "Chapter 14: Model compression and pruning",
+      "a": 95,
+      "b": 100
+     },
+     {
+      "t": "Chapter 15: Quantization, distillation and edge deployment",
+      "a": 101,
+      "b": 107
+     },
+     {
+      "t": "Chapter 16: System optimization for generative AI",
+      "a": 108,
+      "b": 111
+     },
+     {
+      "t": "Chapter 17: Federated learning",
+      "a": 112,
+      "b": 114
+     },
+     {
+      "t": "Formula sheet",
+      "a": 115,
+      "b": 118
+     },
+     {
+      "t": "Past papers, fully solved",
+      "a": 119,
+      "b": 129
+     },
+     {
+      "t": "Mock exams",
+      "a": 130,
+      "b": 132
+     },
+     {
+      "t": "Quiz",
+      "a": 133,
+      "b": 144
+     },
+     {
+      "t": "Quick recall",
+      "a": 145,
+      "b": 147
+     },
+     {
+      "t": "Glossary",
+      "a": 148,
+      "b": 149
+     }
+    ]
+   }
+  },
+  {
+   "key": "cai",
+   "sem": 3,
+   "short": "Conversational AI",
+   "name": "Conversational AI",
+   "code": "AIMLCZG521",
+   "about": "Sessions 1–8, two mock tests and an end-sem preview.",
+   "exam": [
+    "30%, closed book, Sessions 1–8",
+    "40%, open book, Sessions 1–16",
+    "Not in the added files"
+   ],
+   "js": true,
+   "chapters": [
+    {
+     "id": "cai-s1",
+     "t": "Session 1: Foundations, lifecycle, BPE",
+     "n": 13
+    },
+    {
+     "id": "cai-s2",
+     "t": "Session 2: Transformers, attention, prompting",
+     "n": 14
+    },
+    {
+     "id": "cai-s3",
+     "t": "Session 3: Architecture, models, cost",
+     "n": 19
+    },
+    {
+     "id": "cai-s4",
+     "t": "Session 4: Function calling, ReAct",
+     "n": 12
+    },
+    {
+     "id": "cai-s5",
+     "t": "Session 5: Memory",
+     "n": 9
+    },
+    {
+     "id": "cai-s6",
+     "t": "Session 6: Embeddings, search, RRF",
+     "n": 13
+    },
+    {
+     "id": "cai-s7",
+     "t": "Session 7: RAG and agentic RAG",
+     "n": 15
+    }
+   ],
+   "pdf": {
+    "file": "pdf/cai.pdf",
+    "pages": 164,
+    "bytes": 3945839,
+    "parts": [
+     {
+      "t": "Start here and contents",
+      "a": 1,
+      "b": 8
+     },
+     {
+      "t": "Session 1: Foundations of conversational and agentic AI",
+      "a": 9,
+      "b": 26
+     },
+     {
+      "t": "Session 2: LLM foundations for conversational agents",
+      "a": 27,
+      "b": 47
+     },
+     {
+      "t": "Session 3: System architecture for conversational AI",
+      "a": 48,
+      "b": 68
+     },
+     {
+      "t": "Session 4: Tool integration and function calling",
+      "a": 69,
+      "b": 82
+     },
+     {
+      "t": "Session 5: Memory mechanisms",
+      "a": 83,
+      "b": 91
+     },
+     {
+      "t": "Session 6: Embeddings, vector databases and retrieval",
+      "a": 92,
+      "b": 110
+     },
+     {
+      "t": "Sessions 7 and 8: RAG and agentic retrieval",
+      "a": 111,
+      "b": 128
+     },
+     {
+      "t": "Important formulae",
+      "a": 129,
+      "b": 139
+     },
+     {
+      "t": "Mock tests",
+      "a": 140,
+      "b": 146
+     },
+     {
+      "t": "Last-day revision",
+      "a": 147,
+      "b": 150
+     },
+     {
+      "t": "Older topics: RLHF, DPO, LoRA, Self-Instruct",
+      "a": 151,
+      "b": 154
+     },
+     {
+      "t": "End-sem preview: Sessions 9–16",
+      "a": 155,
+      "b": 160
+     },
+     {
+      "t": "Quick recall",
+      "a": 161,
+      "b": 164
+     }
+    ]
+   }
+  },
+  {
+   "key": "edge",
+   "sem": 3,
+   "short": "ML on the Edge",
+   "name": "ML on the Edge",
+   "code": "AIMLCZG535",
+   "about": "16 sessions, 4 solved past papers, mock tests, quiz and calculators.",
+   "exam": [
+    "30%, closed book, Sessions 1–8. 27 Dec 2026, afternoon",
+    "40%, open book, all sessions. 7 Mar 2027, afternoon",
+    "Assignment 30%"
+   ],
+   "js": true,
+   "chapters": [
+    {
+     "id": "edge-s1",
+     "t": "Session 1: What edge AI is, cloud and fog",
+     "n": 7
+    },
+    {
+     "id": "edge-s2",
+     "t": "Session 2: Characteristics and system design",
+     "n": 5
+    },
+    {
+     "id": "edge-s3",
+     "t": "Session 3: Devices, accelerators and cost",
+     "n": 7
+    },
+    {
+     "id": "edge-s4",
+     "t": "Session 4: Co-design, profiling, RTOS, Linux",
+     "n": 7
+    },
+    {
+     "id": "edge-s5",
+     "t": "Session 5: Streams, windows, features, fusion",
+     "n": 7
+    },
+    {
+     "id": "edge-s6",
+     "t": "Session 6: Databases, MQTT, Kafka, gRPC, EdgeX",
+     "n": 8
+    },
+    {
+     "id": "edge-s7",
+     "t": "Session 7: Pipeline and runtimes",
+     "n": 6
+    },
+    {
+     "id": "edge-s8",
+     "t": "Session 8: Containers, IoT platforms, monitoring",
+     "n": 6
+    },
+    {
+     "id": "edge-s9",
+     "t": "Session 9: CI/CD, versioning, registries",
+     "n": 5
+    },
+    {
+     "id": "edge-s10",
+     "t": "Session 10: Drift, PSI, OTA, shadow, A/B",
+     "n": 5
+    },
+    {
+     "id": "edge-s11",
+     "t": "Session 11: Quantization, pruning, KD, NAS",
+     "n": 6
+    },
+    {
+     "id": "edge-s12",
+     "t": "Session 12: MobileNet, TinyBERT, compilers, metrics",
+     "n": 6
+    },
+    {
+     "id": "edge-s13",
+     "t": "Session 13: Federated learning and privacy",
+     "n": 5
+    },
+    {
+     "id": "edge-s14",
+     "t": "Session 14: Encryption, TEE, secure boot, model theft",
+     "n": 6
+    },
+    {
+     "id": "edge-s15",
+     "t": "Session 15: Tools, energy, MLPerf, case studies",
+     "n": 6
+    },
+    {
+     "id": "edge-s16",
+     "t": "Session 16: TinyML, edge LLMs, swarm, green AI",
+     "n": 7
+    },
+    {
+     "id": "edge-l1",
+     "t": "Lab 1: Edge and cloud compared",
+     "n": 8
+    }
+   ],
+   "pdf": {
+    "file": "pdf/edge.pdf",
+    "pages": 132,
+    "bytes": 3951611,
+    "parts": [
+     {
+      "t": "Start here and contents",
+      "a": 1,
+      "b": 6
+     },
+     {
+      "t": "Session 1: Foundations of edge AI",
+      "a": 7,
+      "b": 12
+     },
+     {
+      "t": "Session 2: The edge–cloud continuum and system architecture",
+      "a": 13,
+      "b": 17
+     },
+     {
+      "t": "Session 3: Edge hardware: devices, accelerators and platforms",
+      "a": 18,
+      "b": 24
+     },
+     {
+      "t": "Session 4: Hardware–software co-design and embedded deployment",
+      "a": 25,
+      "b": 29
+     },
+     {
+      "t": "Session 5: IoT data: ingestion, streaming, features and sensor fusion",
+      "a": 30,
+      "b": 36
+     },
+     {
+      "t": "Session 6: Edge data stores, messaging and use cases",
+      "a": 37,
+      "b": 43
+     },
+     {
+      "t": "Session 7: The model pipeline and edge frameworks",
+      "a": 44,
+      "b": 48
+     },
+     {
+      "t": "Session 8: Containers, edge platforms and monitoring",
+      "a": 49,
+      "b": 53
+     },
+     {
+      "t": "Session 9: The edge MLOps lifecycle",
+      "a": 54,
+      "b": 57
+     },
+     {
+      "t": "Session 10: Drift monitoring, updates and safe roll-out",
+      "a": 58,
+      "b": 62
+     },
+     {
+      "t": "Session 11: Model optimization for the edge",
+      "a": 63,
+      "b": 66
+     },
+     {
+      "t": "Session 12: Efficient networks, compilers and trade-offs",
+      "a": 67,
+      "b": 71
+     },
+     {
+      "t": "Session 13: Federated learning and data privacy",
+      "a": 72,
+      "b": 76
+     },
+     {
+      "t": "Session 14: Secure inference and model protection",
+      "a": 77,
+      "b": 80
+     },
+     {
+      "t": "Session 15: Benchmarking and optimisation tools",
+      "a": 81,
+      "b": 84
+     },
+     {
+      "t": "Session 16: Future trends and ethics",
+      "a": 85,
+      "b": 88
+     },
+     {
+      "t": "Lab 1: Edge and cloud compared",
+      "a": 89,
+      "b": 93
+     },
+     {
+      "t": "Formula sheet",
+      "a": 94,
+      "b": 95
+     },
+     {
+      "t": "Past papers, fully solved",
+      "a": 96,
+      "b": 102
+     },
+     {
+      "t": "Mock tests",
+      "a": 103,
+      "b": 106
+     },
+     {
+      "t": "Last-day revision",
+      "a": 107,
+      "b": 108
+     },
+     {
+      "t": "Quiz",
+      "a": 109,
+      "b": 123
+     },
+     {
+      "t": "Quick recall",
+      "a": 124,
+      "b": 129
+     },
+     {
+      "t": "Glossary and textbook map",
+      "a": 130,
+      "b": 132
+     }
+    ]
+   },
+   "dates": [
+    {
+     "on": "2026-12-27",
+     "t": "mid-sem",
+     "i": "afternoon. 30 marks, 2 hours, closed book, Sessions 1 to 8.",
+     "last": "edge-last"
+    },
+    {
+     "on": "2027-03-07",
+     "t": "end-sem",
+     "i": "afternoon. 40 marks, 2½ hours, open book, all sessions.",
+     "last": "edge-last"
+    }
+   ]
+  },
+  {
+   "key": "llm",
+   "sem": 3,
+   "short": "LLMs",
+   "name": "LLMs for Generative AI",
+   "code": "AIMLCZG536",
+   "about": "Sessions 1–15, 7 solved past papers, mock tests, quiz and calculators.",
+   "js": true,
+   "chapters": [
+    {
+     "id": "llm-s1",
+     "t": "Session 1: Language models, BPE, embeddings, LM head",
+     "n": 8
+    },
+    {
+     "id": "llm-s2",
+     "t": "Session 2: Pre-training, scaling laws, CPT",
+     "n": 8
+    },
+    {
+     "id": "llm-s3",
+     "t": "Session 3: Attention review, PEFT, LoRA, QLoRA",
+     "n": 7
+    },
+    {
+     "id": "llm-s4",
+     "t": "Session 4: RMSNorm, RoPE, SwiGLU, MoE",
+     "n": 6
+    },
+    {
+     "id": "llm-s5",
+     "t": "Session 5: The loop, Top-K, Top-P, temperature, beam",
+     "n": 5
+    },
+    {
+     "id": "llm-s6",
+     "t": "Session 6: Prefill, KV cache, speculative, paging",
+     "n": 6
+    },
+    {
+     "id": "llm-s7",
+     "t": "Session 7: FlashAttention, GQA, MLA, quantization",
+     "n": 6
+    },
+    {
+     "id": "llm-s9",
+     "t": "Session 9: Reward models, PPO, DPO, GRPO, CAI",
+     "n": 9
+    },
+    {
+     "id": "llm-s10",
+     "t": "Sessions 10 and 11: Prompting, chains, tools, structured output",
+     "n": 10
+    },
+    {
+     "id": "llm-s12",
+     "t": "Session 12: Chunking, BM25, dense, reranking, debugging",
+     "n": 9
+    },
+    {
+     "id": "llm-s13",
+     "t": "Session 13: Agents, patterns, memory, harness",
+     "n": 5
+    },
+    {
+     "id": "llm-s14",
+     "t": "Session 14: Perplexity, BLEU, ROUGE, RAGAS, judges",
+     "n": 9
+    },
+    {
+     "id": "llm-s15",
+     "t": "Session 15: Attacks, guardrails, red teaming, bias",
+     "n": 5
+    }
+   ],
+   "exam": [
+    "30%, closed book, Sessions 1–8. Date not given",
+    "35%, open book, all sessions. Date not given",
+    "Labs 30–35%, optional quiz 5%"
+   ],
+   "pdf": {
+    "file": "pdf/llm.pdf",
+    "pages": 109,
+    "bytes": 3822124,
+    "parts": [
+     {
+      "t": "Start here and contents",
+      "a": 1,
+      "b": 6
+     },
+     {
+      "t": "Session 1: Foundations of large language models",
+      "a": 7,
+      "b": 12
+     },
+     {
+      "t": "Session 2: Pre-training, scaling laws and domain adaptation",
+      "a": 13,
+      "b": 18
+     },
+     {
+      "t": "Session 3: Transformer review and fine-tuning",
+      "a": 19,
+      "b": 23
+     },
+     {
+      "t": "Session 4: Modern architecture improvements",
+      "a": 24,
+      "b": 28
+     },
+     {
+      "t": "Session 5: Inference and decoding",
+      "a": 29,
+      "b": 33
+     },
+     {
+      "t": "Session 6: Inference efficiency",
+      "a": 34,
+      "b": 38
+     },
+     {
+      "t": "Session 7: Efficient architectures and compression",
+      "a": 39,
+      "b": 43
+     },
+     {
+      "t": "Session 9: Preference alignment",
+      "a": 44,
+      "b": 48
+     },
+     {
+      "t": "Sessions 10 and 11: Prompting, reasoning and context engineering",
+      "a": 49,
+      "b": 54
+     },
+     {
+      "t": "Session 12: Retrieval-augmented generation",
+      "a": 55,
+      "b": 60
+     },
+     {
+      "t": "Session 13: LLM agents and multi-agent systems",
+      "a": 61,
+      "b": 65
+     },
+     {
+      "t": "Session 14: Evaluating LLMs",
+      "a": 66,
+      "b": 70
+     },
+     {
+      "t": "Session 15: Safety, security and bias",
+      "a": 71,
+      "b": 75
+     },
+     {
+      "t": "Formula sheet",
+      "a": 76,
+      "b": 77
+     },
+     {
+      "t": "Past papers, fully solved",
+      "a": 78,
+      "b": 84
+     },
+     {
+      "t": "Mock tests",
+      "a": 85,
+      "b": 88
+     },
+     {
+      "t": "Last-day revision",
+      "a": 89,
+      "b": 90
+     },
+     {
+      "t": "Quiz",
+      "a": 91,
+      "b": 102
+     },
+     {
+      "t": "Quick recall",
+      "a": 103,
+      "b": 106
+     },
+     {
+      "t": "Glossary and textbook map",
+      "a": 107,
+      "b": 109
+     }
+    ]
+   }
+  }
+ ]
+}
